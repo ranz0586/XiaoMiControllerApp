@@ -1,7 +1,6 @@
 # Local code graph only; exclude private, generated, and historical content.
 /.git/
 /.history/
-/.superpowers/
 /.claude/
 /.codex/
 /.vercel/
@@ -35,3 +34,6 @@
 *.pem
 *.key
 *.tsbuildinfo
+# Capacitor-generated icon and splash variants add no architecture information.
+/android/app/src/main/res/drawable*/splash.png
+/android/app/src/main/res/mipmap*/ic_launcher*.png

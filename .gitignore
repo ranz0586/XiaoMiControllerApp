@@ -21,3 +21,4 @@ android/**/build/
 .env
 .env.*
 !.env.example
+/graphify-out/cache
